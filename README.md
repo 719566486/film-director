@@ -25,6 +25,7 @@ python install.py --client both
 
 ## 可阅读的内容
 
+- [按片种设计、配音、剪辑与返修的工作页](.agents/skills/film-director/references/AI影片创作经验.md)
 - [导演工作指令](.agents/skills/film-director/SKILL.md)
 - [24 位导演的方法、来源与原创场景推演](.agents/skills/film-director/references/directors.md)
 - [30 部 AI 影片案例与资料链接](.agents/skills/film-director/references/ai-films.md)
